@@ -1,7 +1,10 @@
-a = 10
-b = 20
-if a > b:
+a = 60
+b = 40
+c = 30
+if a > b & a > c:
     print("a is largest")
+elif b > a & b > c:
+        print("b is largest:")
 else:
-    print("b is largest")
-    
+      print("c is largest")
+
