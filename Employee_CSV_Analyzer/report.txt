@@ -1,0 +1,7 @@
+EMPLOYEE SUMMARY
+--------------------
+Total Employees: 5
+Total Salary: 138000
+Average Salary: 27600.0
+Highest Salary: 35000
+Lowest Salary: 20000
